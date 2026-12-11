@@ -1,0 +1,39 @@
+name: Feature request
+description: Suggest a feature that keeps processing local and privacy-first.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: What user or document workflow is currently difficult?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the behavior, UI, or pipeline change you have in mind.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Project constraints
+      options:
+        - label: This can run entirely in the browser without uploading the PDF.
+          required: true
+        - label: This does not require analytics or a remote API.
+          required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives and risks
+      description: Mention layout, memory, accuracy, accessibility, or offline tradeoffs.
+    validations:
+      required: false

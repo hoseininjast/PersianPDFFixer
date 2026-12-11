@@ -76,7 +76,7 @@ reported confidence may be shown as a diagnostic, clearly labelled as such.
 
 ## Quality Score
 
-Scores are in the range `0..1`. A provisional "poor" threshold of `0.42` triggers
+Scores are in the range `0..1`. A provisional "poor" threshold of `0.46` triggers
 OCR. The score uses:
 
 - ratio of canonical Persian word tokens found in the bundled dictionary;

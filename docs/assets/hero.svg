@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Persian PDF Fixer</title>
+  <desc id="desc">A private browser tool that repairs broken Persian PDF text layers.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f1e5"/>
+      <stop offset="1" stop-color="#e9eee6"/>
+    </linearGradient>
+    <radialGradient id="gold" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#d8aa4d" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#d8aa4d" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="22" stdDeviation="22" flood-color="#173f35" flood-opacity=".16"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="520" rx="34" fill="url(#bg)"/>
+  <circle cx="1030" cy="90" r="250" fill="url(#gold)"/>
+  <path d="M0 430C220 320 315 360 472 420s350 75 728-25v125H0Z" fill="#e3e9df" opacity=".7"/>
+  <g transform="translate(72 68) scale(.74)">
+    <rect width="512" height="512" rx="116" fill="#163d34"/>
+    <path d="M0 372 372 0h140v140L140 512H0V372Z" fill="#1d4b3f" opacity=".65"/>
+    <path d="M64 80h28v352H64z" fill="#d8aa4d" opacity=".22"/>
+    <circle cx="426" cy="88" r="58" fill="#d8aa4d" opacity=".1"/>
+    <g transform="rotate(-2 256 256)">
+      <path d="M118 77h203l73 73v285H118V77Z" fill="#fffaf0"/>
+      <path d="M321 77v76h73" fill="#d8aa4d"/>
+      <path d="M170 213h143" stroke="#163d34" stroke-width="24" stroke-linecap="round"/>
+      <path d="M170 269h169" stroke="#163d34" stroke-width="24" stroke-linecap="round"/>
+      <path d="M170 325h84" stroke="#163d34" stroke-width="24" stroke-linecap="round"/>
+      <path d="M260 325h79" stroke="#d8aa4d" stroke-width="24" stroke-linecap="round"/>
+      <circle cx="238" cy="325" r="8" fill="#d8aa4d"/>
+      <circle cx="353" cy="213" r="7" fill="#d8aa4d"/>
+    </g>
+    <circle cx="384" cy="381" r="61" fill="#d8aa4d"/>
+    <path d="m353 380 22 23 43-52" fill="none" stroke="#163d34" stroke-linecap="round" stroke-linejoin="round" stroke-width="18"/>
+  </g>
+  <g transform="translate(512 94)">
+    <text x="0" y="42" fill="#936f2f" font-family="Vazirmatn, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3">PRIVATE · LOCAL · OFFLINE-READY</text>
+    <text x="0" y="125" fill="#163a31" font-family="Vazirmatn, Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="-3">Persian PDF Fixer</text>
+    <text x="0" y="178" fill="#1b5848" font-family="Vazirmatn, Arial, sans-serif" font-size="31" font-weight="500">Give broken Persian PDFs a readable text layer.</text>
+    <text x="0" y="230" fill="#65766f" font-family="Vazirmatn, Arial, sans-serif" font-size="21">Repair text locally. OCR only when needed. Verify every page.</text>
+    <g transform="translate(0 280)">
+      <rect width="148" height="42" rx="21" fill="#163d34"/>
+      <text x="74" y="27" fill="#fffaf0" text-anchor="middle" font-family="Vazirmatn, Arial, sans-serif" font-size="15" font-weight="650">No file uploads</text>
+      <rect x="161" width="153" height="42" rx="21" fill="#fffdf8" stroke="#d8d7cc"/>
+      <text x="237.5" y="27" fill="#163a31" text-anchor="middle" font-family="Vazirmatn, Arial, sans-serif" font-size="15" font-weight="650">Persian OCR</text>
+      <rect x="327" width="143" height="42" rx="21" fill="#fffdf8" stroke="#d8d7cc"/>
+      <text x="398.5" y="27" fill="#163a31" text-anchor="middle" font-family="Vazirmatn, Arial, sans-serif" font-size="15" font-weight="650">MIT licensed</text>
+    </g>
+  </g>
+  <g transform="translate(944 318)" filter="url(#shadow)">
+    <rect width="190" height="125" rx="18" fill="#fffdf8"/>
+    <text x="95" y="38" fill="#6b7c75" text-anchor="middle" font-family="Vazirmatn, Arial, sans-serif" font-size="12" font-weight="650">PAGE TEXT SCORE</text>
+    <text x="95" y="83" fill="#1b5848" text-anchor="middle" font-family="Vazirmatn, Arial, sans-serif" font-size="37" font-weight="700">92%</text>
+    <rect x="29" y="100" width="132" height="7" rx="3.5" fill="#e7e4db"/>
+    <rect x="29" y="100" width="121" height="7" rx="3.5" fill="#d8aa4d"/>
+  </g>
+</svg>

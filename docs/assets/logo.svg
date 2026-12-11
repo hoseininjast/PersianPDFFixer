@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 300" role="img" aria-labelledby="title desc">
+  <title id="title">Persian PDF Fixer logo</title>
+  <desc id="desc">Persian PDF Fixer mark with the product wordmark.</desc>
+  <g transform="translate(24 28) scale(.477)">
+    <rect width="512" height="512" rx="116" fill="#163d34"/>
+    <path d="M0 372 372 0h140v140L140 512H0V372Z" fill="#1d4b3f" opacity=".65"/>
+    <path d="M64 80h28v352H64z" fill="#d8aa4d" opacity=".22"/>
+    <circle cx="426" cy="88" r="58" fill="#d8aa4d" opacity=".1"/>
+    <g transform="rotate(-2 256 256)">
+      <path d="M118 77h203l73 73v285H118V77Z" fill="#fffaf0"/>
+      <path d="M321 77v76h73" fill="#d8aa4d"/>
+      <path d="M170 213h143" stroke="#163d34" stroke-width="24" stroke-linecap="round"/>
+      <path d="M170 269h169" stroke="#163d34" stroke-width="24" stroke-linecap="round"/>
+      <path d="M170 325h84" stroke="#163d34" stroke-width="24" stroke-linecap="round"/>
+      <path d="M260 325h79" stroke="#d8aa4d" stroke-width="24" stroke-linecap="round"/>
+      <circle cx="238" cy="325" r="8" fill="#d8aa4d"/>
+      <circle cx="353" cy="213" r="7" fill="#d8aa4d"/>
+      <circle cx="189" cy="269" r="7" fill="#d8aa4d"/>
+    </g>
+    <circle cx="384" cy="381" r="61" fill="#d8aa4d"/>
+    <path d="m353 380 22 23 43-52" fill="none" stroke="#163d34" stroke-linecap="round" stroke-linejoin="round" stroke-width="18"/>
+  </g>
+  <text x="300" y="137" fill="#163a31" font-family="Vazirmatn, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-2">Persian PDF Fixer</text>
+  <text x="302" y="187" fill="#6b7c75" font-family="Vazirmatn, Arial, sans-serif" font-size="25" font-weight="500" letter-spacing="2">LOCAL PERSIAN TEXT RECOVERY</text>
+  <path d="M303 218h220" stroke="#d8aa4d" stroke-width="4" stroke-linecap="round"/>
+</svg>
