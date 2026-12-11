@@ -4,10 +4,10 @@
   "private": true,
   "description": "Repair broken Persian PDF text layers locally in your browser.",
   "license": "MIT",
-  "homepage": "https://hoseinfordev.github.io/PersianPDFFixer/",
+  "homepage": "https://hoseininjast.github.io/PersianPDFFixer/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/hoseinfordev/PersianPDFFixer.git"
+    "url": "https://github.com/hoseininjast/PersianPDFFixer.git"
   },
   "keywords": [
     "persian",

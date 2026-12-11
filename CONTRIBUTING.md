@@ -11,7 +11,7 @@ Requirements:
 - npm
 
 ```bash
-git clone https://github.com/hoseinfordev/PersianPDFFixer.git
+git clone https://github.com/hoseininjast/PersianPDFFixer.git
 cd PersianPDFFixer
 npm ci
 npm run dev

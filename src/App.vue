@@ -396,7 +396,7 @@ onBeforeUnmount(() => {
         <span>Persian PDF Fixer <small>v{{ version }}</small></span>
       </div>
       <p>Open source under MIT · Built for private local repair.</p>
-      <a href="https://github.com/hoseinfordev/PersianPDFFixer">GitHub</a>
+      <a href="https://github.com/hoseininjast/PersianPDFFixer">GitHub</a>
     </footer>
 
     <ImageLightbox

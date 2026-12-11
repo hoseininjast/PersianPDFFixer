@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/hoseinfordev/PersianPDFFixer/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/hoseinfordev/PersianPDFFixer/actions/workflows/ci.yml/badge.svg"></a>
-  <a href="https://github.com/hoseinfordev/PersianPDFFixer/actions/workflows/deploy.yml"><img alt="Deploy to GitHub Pages" src="https://github.com/hoseinfordev/PersianPDFFixer/actions/workflows/deploy.yml/badge.svg"></a>
+  <a href="https://github.com/hoseininjast/PersianPDFFixer/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/hoseininjast/PersianPDFFixer/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/hoseininjast/PersianPDFFixer/actions/workflows/deploy.yml"><img alt="Deploy to GitHub Pages" src="https://github.com/hoseininjast/PersianPDFFixer/actions/workflows/deploy.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-1b5848"></a>
   <img alt="PWA offline-ready" src="https://img.shields.io/badge/PWA-offline--ready-d8aa4d">
   <img alt="Vue 3 + TypeScript" src="https://img.shields.io/badge/Vue_3-TypeScript-42b883">
@@ -125,7 +125,7 @@ The quality score is a heuristic signal, **not an accuracy percentage**.
 Requirements: Node.js **22.13+** and npm.
 
 ```bash
-git clone https://github.com/hoseinfordev/PersianPDFFixer.git
+git clone https://github.com/hoseininjast/PersianPDFFixer.git
 cd PersianPDFFixer
 npm ci
 npm run dev
