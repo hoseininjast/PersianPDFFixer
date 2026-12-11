@@ -5,8 +5,6 @@ dev-dist/
 coverage/
 *.log
 tests/fixtures/generated/
-docs/assets/app-preview.png
-docs/assets/app-mobile.png
 docs/assets/demo.gif
 .vite/
 *.tsbuildinfo

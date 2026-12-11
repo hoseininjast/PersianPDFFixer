@@ -48,7 +48,9 @@ export default defineConfig({
         ],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,png,woff2,wasm,gz,traineddata}'],
+        globPatterns: [
+          '**/*.{js,mjs,css,html,svg,png,woff2,wasm,gz,traineddata,bcmap,pfb,ttf}',
+        ],
         maximumFileSizeToCacheInBytes: 36 * 1024 * 1024,
         navigateFallback: `${base}index.html`,
         cleanupOutdatedCaches: true,
