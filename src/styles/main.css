@@ -1,8 +1,19 @@
 :root {
   color-scheme: light;
   font-family: 'Vazirmatn Variable', sans-serif;
-  background: #f5f1e8;
-  color: #18342d;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --canvas: #f4efe4;
+  --paper: #fffdf8;
+  --ink: #163a31;
+  --green: #1b5848;
+  --green-light: #2d7b64;
+  --gold: #d8aa4d;
+  --gold-dark: #936f2f;
+  --muted: #65766f;
+  --line: rgb(24 61 51 / 11%);
+  background: var(--canvas);
+  color: var(--ink);
 }
 
 * {
@@ -13,15 +24,87 @@ body {
   margin: 0;
   min-width: 320px;
   min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
 }
 
 button,
-input {
+input,
+textarea {
   font: inherit;
 }
 
-.shell {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 4rem 2rem;
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: rgb(216 170 77 / 32%);
+  color: var(--ink);
+}
+
+.button {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 0.9rem;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 0.74rem;
+  font-weight: 680;
+  transition:
+    background 160ms ease,
+    border-color 160ms ease,
+    transform 160ms ease;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+}
+
+.button-primary {
+  border-color: var(--green);
+  background: var(--green);
+  color: #fffaf0;
+  box-shadow: 0 5px 14px rgb(23 76 61 / 16%);
+}
+
+.button-primary:hover {
+  background: #154c3e;
+}
+
+.button-ghost {
+  border-color: var(--line);
+  background: rgb(255 255 255 / 45%);
+  color: var(--ink);
+}
+
+.button-ghost:hover {
+  border-color: rgb(29 84 70 / 23%);
+  background: rgb(255 255 255 / 75%);
+}
+
+.button-small {
+  min-height: 34px;
+  padding: 0.38rem 0.7rem;
+  font-size: 0.68rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
