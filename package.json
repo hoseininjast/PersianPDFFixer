@@ -1,0 +1,48 @@
+{
+  "name": "persian-pdf-fixer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Repair broken Persian PDF text layers locally in your browser.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "node scripts/prepare-runtime-assets.mjs && vite",
+    "build": "node scripts/prepare-runtime-assets.mjs && vue-tsc -b && vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --max-warnings 0",
+    "typecheck": "vue-tsc -b",
+    "test": "node scripts/generate-fixtures.mjs && vitest run",
+    "test:watch": "node scripts/generate-fixtures.mjs && vitest",
+    "test:ocr": "node scripts/generate-fixtures.mjs && RUN_OCR_TESTS=1 vitest run tests/ocr.integration.test.ts",
+    "fixtures": "node scripts/generate-fixtures.mjs",
+    "screenshots": "node scripts/capture-screenshots.mjs",
+    "prepare": "node scripts/prepare-runtime-assets.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/vazirmatn": "^5.3.1",
+    "bidi-js": "^1.1.0",
+    "docx": "^9.16.2",
+    "pdfjs-dist": "^6.5.438",
+    "tesseract.js": "^7.0.0",
+    "tesseract.js-core": "^7.0.0",
+    "vue": "^3.5.47"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.0",
+    "@types/node": "^24.10.0",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "@vue/eslint-config-typescript": "^14.9.0",
+    "eslint": "^10.0.0",
+    "eslint-plugin-vue": "^10.13.0",
+    "playwright": "^1.66.0",
+    "sharp": "^0.34.5",
+    "typescript": "~5.9.3",
+    "vite": "^8.4.2",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2",
+    "vue-tsc": "^3.4.1"
+  }
+}
