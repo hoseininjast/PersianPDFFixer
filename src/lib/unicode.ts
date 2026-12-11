@@ -121,7 +121,6 @@ const ISOLATED_FORM_CHARACTERS = new Set(
   ),
 )
 
-// eslint-disable-next-line no-misleading-character-class
 export const PERSIAN_LETTERS = /[\u0621-\u063A\u0641-\u064A\u066E-\u06D3\u06FA-\u06FF]/u
 
 export function countArabicLetters(text: string): number {
@@ -184,6 +183,7 @@ export function normalizePersianCharacters(text: string): string {
 
 export function normalizeForLookup(text: string): string {
   return normalizePersianCharacters(normalizeUnicode(text))
+    // eslint-disable-next-line no-misleading-character-class
     .replace(/[\u200C\u064B-\u065F\u0670]/gu, '')
     .trim()
 }
@@ -208,6 +208,37 @@ export function visualOrderToLogical(text: string): string {
         reverseRange(characters, start, end)
       }
       return characters.join('')
+    })
+    .join('\n')
+}
+
+/**
+ * Reverses Arabic-script runs without touching Latin runs, digits, whitespace,
+ * or punctuation. This repairs extractors that reverse characters within each
+ * RTL word while retaining logical word order.
+ */
+export function reverseArabicRuns(text: string): string {
+  return text.replace(
+    // eslint-disable-next-line no-misleading-character-class
+    /[\u0621-\u063A\u0641-\u064A\u066E-\u06D5\u06FA-\u06FF\uFB50-\uFDFF\uFE70-\uFEFF\u064B-\u065F\u0670\u200C]+/gu,
+    (run) => Array.from(run).reverse().join(''),
+  )
+}
+
+/**
+ * Reverses RTL word order while keeping every word's internal order intact.
+ * The bidi base direction is detected first so LTR lines are left alone.
+ */
+export function reverseRtlWordOrder(text: string): string {
+  return text
+    .split('\n')
+    .map((line) => {
+      if (detectBaseDirection(line) !== 'rtl') return line
+      const match = line.match(/^(\s*)(.*?)(\s*)$/u)
+      if (!match) return line
+      const words = match[2].trim().split(/\s+/u)
+      if (words.length < 2) return line
+      return `${match[1]}${words.reverse().join(' ')}${match[3]}`
     })
     .join('\n')
 }

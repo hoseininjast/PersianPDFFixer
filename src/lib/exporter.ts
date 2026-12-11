@@ -119,7 +119,10 @@ export function downloadBlob(blob: Blob, filename: string): void {
 
 export function safeBaseName(filename: string): string {
   const name = filename.replace(/\.[^.]+$/u, '')
-  const cleaned = name.replace(/[^\p{L}\p{N}\-_ ]/gu, '').trim()
+  const cleaned = name
+    .replace(/[^\p{L}\p{N}\-_ ]/gu, '')
+    .replace(/\s+/gu, ' ')
+    .trim()
   return cleaned || 'persian-pdf'
 }
 

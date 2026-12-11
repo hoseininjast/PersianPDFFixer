@@ -2,6 +2,8 @@ import { scoreText, type TextQuality } from './scoring'
 import {
   normalizePersianCharacters,
   normalizeUnicode,
+  reverseArabicRuns,
+  reverseRtlWordOrder,
   visualOrderToLogical,
 } from './unicode'
 
@@ -29,9 +31,15 @@ export interface RepairResult {
 export function buildRepairCandidates(rawText: string): RepairResult {
   const nfkc = normalizeUnicode(rawText)
   const visual = visualOrderToLogical(rawText)
+  const reversedRuns = reverseArabicRuns(rawText)
+  const reversedWords = reverseRtlWordOrder(rawText)
+  const visualRuns = reverseArabicRuns(visual)
   const normalized = normalizePersianCharacters(rawText)
   const nfkcNormalized = normalizePersianCharacters(nfkc)
   const visualNormalized = normalizePersianCharacters(visual)
+  const reversedRunsNormalized = normalizePersianCharacters(reversedRuns)
+  const reversedWordsNormalized = normalizePersianCharacters(reversedWords)
+  const visualRunsNormalized = normalizePersianCharacters(visualRuns)
 
   const definitions: Array<Omit<RepairCandidate, 'quality' | 'rank'>> = [
     {
@@ -53,6 +61,24 @@ export function buildRepairCandidates(rawText: string): RepairResult {
       steps: ['visual-order'],
     },
     {
+      id: 'reversed-runs',
+      label: 'Reversed RTL characters repaired',
+      text: reversedRuns.trim(),
+      steps: ['visual-order'],
+    },
+    {
+      id: 'reversed-words',
+      label: 'Reversed RTL word order repaired',
+      text: reversedWords.trim(),
+      steps: ['visual-order'],
+    },
+    {
+      id: 'visual-runs',
+      label: 'Bidi line + character repair',
+      text: visualRuns.trim(),
+      steps: ['visual-order'],
+    },
+    {
       id: 'normalized',
       label: 'Persian characters normalized',
       text: normalized,
@@ -68,6 +94,24 @@ export function buildRepairCandidates(rawText: string): RepairResult {
       id: 'visual-normalized',
       label: 'Visual order + Persian normalization',
       text: visualNormalized,
+      steps: ['visual-order', 'persian-characters'],
+    },
+    {
+      id: 'reversed-runs-normalized',
+      label: 'RTL characters + Persian normalization',
+      text: reversedRunsNormalized,
+      steps: ['visual-order', 'persian-characters'],
+    },
+    {
+      id: 'reversed-words-normalized',
+      label: 'RTL word order + Persian normalization',
+      text: reversedWordsNormalized,
+      steps: ['visual-order', 'persian-characters'],
+    },
+    {
+      id: 'visual-runs-normalized',
+      label: 'Bidi line + characters + normalization',
+      text: visualRunsNormalized,
       steps: ['visual-order', 'persian-characters'],
     },
     {

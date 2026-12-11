@@ -24,15 +24,27 @@ export async function recognizePersianPage(
   const activeWorker = await getWorker()
   throwIfAborted(signal)
 
+  let rejectOnAbort: (error: Error) => void = () => undefined
+  const aborted = new Promise<never>((_, reject) => {
+    rejectOnAbort = reject
+  })
   const abortWorker = () => {
-    void activeWorker.terminate()
     worker = null
     workerPromise = null
+    rejectOnAbort(createAbortError())
+    // Tesseract does not always reject an in-flight recognize() after its
+    // worker is terminated. Stop waiting immediately and terminate in the
+    // background so the page can be cancelled without blocking the UI.
+    void activeWorker.terminate().catch(() => undefined)
   }
   signal.addEventListener('abort', abortWorker, { once: true })
+  if (signal.aborted) abortWorker()
 
   try {
-    const result = await activeWorker.recognize(canvas, {}, { text: true })
+    const result = await Promise.race([
+      activeWorker.recognize(canvas, {}, { text: true }),
+      aborted,
+    ])
     throwIfAborted(signal)
     return {
       text: result.data.text.trim(),
@@ -111,7 +123,11 @@ function normalizeProgress(status: string, progress: number): OcrProgress {
 
 function throwIfAborted(signal: AbortSignal): void {
   if (!signal.aborted) return
+  throw createAbortError()
+}
+
+function createAbortError(): Error {
   const error = new Error('Processing cancelled.')
   error.name = 'AbortError'
-  throw error
+  return error
 }

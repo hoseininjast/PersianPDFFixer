@@ -48,9 +48,19 @@ export function assemblePageText(
     }
   }
 
-  return lines
-    .sort((a, b) => b.y - a.y)
-    .map(buildLine)
+  const orderedLines = lines.sort((a, b) => b.y - a.y)
+  return orderedLines
+    .map((line, index) => {
+      if (index === 0) return buildLine(line)
+      const previous = orderedLines[index - 1]!
+      const lineHeight = Math.max(...line.fragments.map((fragment) => fragment.height))
+      const previousHeight = Math.max(
+        ...previous.fragments.map((fragment) => fragment.height),
+      )
+      const paragraphGap =
+        previous.y - line.y > Math.max(lineHeight, previousHeight) * 2.2
+      return `${paragraphGap ? '\n' : ''}${buildLine(line)}`
+    })
     .filter(Boolean)
     .join('\n')
     .replace(/[ \t]+\n/gu, '\n')
