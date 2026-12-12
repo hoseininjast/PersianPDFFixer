@@ -24,10 +24,6 @@
   <a href="CONTRIBUTING.md">مشارکت</a>
 </p>
 
-> **وضعیت:** نسخه آلفا (`v0.1.x`). مسیر ترمیم قطعی و OCR محلی کار می‌کنند؛
-> اما دقت OCR روی اسناد واقعی **اندازه‌گیری نشده است**. همیشه صفحه‌ها را پیش از
-> خروجی گرفتن بررسی کنید.
-
 <p align="center">
   <img src="docs/assets/app-preview.png" alt="صفحه اصلی Persian PDF Fixer" width="92%">
 </p>
@@ -51,17 +47,6 @@
   می‌تواند بین متن استخراج‌شده و OCR جابه‌جا شود.
 - **خروجی محلی:** کپی در کلیپ‌بورد یا دانلود `.txt`، `.md` و `.docx` با
   چیدمان راست‌به‌چپ و فونت وزیرمتن.
-
-## نمایش
-
-<p align="center">
-  <img src="docs/assets/demo-placeholder.svg" alt="جای‌نگهدار GIF نمایشی" width="92%">
-</p>
-
-<p align="center">
-  <sub>جای‌نگهدار GIF — پس از ضبط ویدیو، فایل
-  <code>docs/assets/demo.gif</code> را جایگزین کنید.</sub>
-</p>
 
 ## تصاویر
 
@@ -154,8 +139,6 @@ workflow مربوط به Pages با
 ```bash
 VITE_BASE_PATH=/my-path/ npm run build
 ```
-
-workflow آماده است، اما در محیط توسعه فعلی هیچ استقراری انجام نمی‌شود.
 
 ## حریم خصوصی و حالت آفلاین
 

@@ -22,10 +22,6 @@
   <a href="CONTRIBUTING.md">Contributing</a>
 </p>
 
-> **Status:** alpha (`v0.1.x`). The deterministic repair path and local OCR
-> fallback are functional. Real-world OCR accuracy has **not** been benchmarked;
-> always review pages before exporting.
-
 <p align="center">
   <img src="docs/assets/app-preview.png" alt="Persian PDF Fixer home screen" width="92%">
 </p>
@@ -49,17 +45,6 @@ without sending it to a server.
   switch that page between extracted text and OCR.
 - **Local exports:** copy to clipboard or download `.txt`, `.md`, and `.docx`
   with RTL formatting and a bundled Vazirmatn font.
-
-## Demo
-
-<p align="center">
-  <img src="docs/assets/demo-placeholder.svg" alt="Demo GIF placeholder: upload, review, export" width="92%">
-</p>
-
-<p align="center">
-  <sub>GIF placeholder — replace <code>docs/assets/demo-placeholder.svg</code> with
-  <code>docs/assets/demo.gif</code> after recording the walkthrough.</sub>
-</p>
 
 ## Screenshots
 
@@ -156,9 +141,6 @@ time:
 ```bash
 VITE_BASE_PATH=/my-path/ npm run build
 ```
-
-The workflow is ready but this repository is not deployed by the development
-setup; deployment only happens when the workflow runs in GitHub.
 
 ## Privacy and offline behavior
 
